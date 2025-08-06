@@ -1,0 +1,43 @@
+.signin-container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.signin-title {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+.signin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.signin-button {
+    padding: 0.75rem;
+    background-color: #4dabf7;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 0.5rem;
+}
+
+.signin-button:hover {
+    background-color: #339af0;
+}
+
+.signin-button:disabled {
+    background-color: #adb5bd;
+    cursor: not-allowed;
+}
